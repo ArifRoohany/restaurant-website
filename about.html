@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Restaurant — Home</title>
+  <!-- Swiper CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <!-- font awasome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR SECTION -->
+  <div class="navbar-wrap">
+    <header class="navbar" id="navbar">
+      <!-- Logo (left) -->
+      <a href="#" class="logo" id="logo" style="text-decoration: none; margin-top: 10px;">
+        <!-- <div class="mark">R</div> -->
+        <div class="text">
+          <img src="images/logo2.png" width="50" style="border-radius: 50%;" alt="">
+        </div>
+      </a>
+
+      <!-- Desktop nav (right) -->
+      <nav class="desktop-menu" id="desktopMenu" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+
+        <a href="book.html" class="cta-btn" id="bookBtnTop">BOOK A TABLE</a>
+      </nav>
+
+      <!-- hamburger shown on small screens -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span class="bars"></span>
+    <i class="fa-solid fa-xmark close-icon"></i>
+      </button>
+    </header>
+
+    <!-- mobile menu (top-to-bottom slide) -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="about.html" class="mobile-link active">About</a>
+      <a href="services.html" class="mobile-link">Services</a>
+      <a href="menu.html" class="mobile-link">Menu</a>
+      <a href="contact.html" class="mobile-link">Contact</a>
+      <div class="cta">
+        <a href="book.html" style="width: 100%;" class="cta-btn" id="bookBtnTop">BOOK A TABLE</a>
+      </div>
+    </div>
+  </div>
+
+
+ <!-- ===========================
+     PAGE HEADER SECTION
+=========================== -->
+<section class="page-header">
+  <div class="header-content">
+    <h2>About Us</h2>
+    <p>
+      <a href="index.html">Home</a> 
+      <span>></span> 
+      <a href="about.html">About</a>
+    </p>
+  </div>
+</section>
+
+
+
+<!-- GO TO TOP BUTTON -->
+<button id="goTopBtn" title="Go to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about-section">
+  <div class="container">
+    <div class="about-content">
+      <!-- Left Column: Gallery -->
+      <div class="about-gallery">
+        <div class="gallery-item" data-delay="0"><img src="images/bar1.jpg" alt="Dish 1"></div>
+        <div class="gallery-item small" data-delay="100"><img src="images/res1.jpg" alt="Dish 2"></div>
+        <div class="gallery-item small" data-delay="200"><img src="images/food1.jpg" alt="Dish 3"></div>
+        <div class="gallery-item" data-delay="300"><img src="images/food2.jpg" alt="Dish 4"></div>
+      </div>
+
+      <!-- Right Column: Text Content -->
+      <div class="about-text">
+        <div class="site-name" data-delay="0">
+          <span class="line"></span>
+          <h4>Naseeb Resturant</h4>
+        </div>
+
+        <h2 class="main-title" data-delay="100">
+          Wellcome to <i class="fa-solid fa-utensils icon"></i> Resturant
+        </h2>
+
+        <p class="short-text" data-delay="200">
+          Our restaurant offers a delightful fusion of traditional and modern cuisine crafted with love and passion for flavors.
+        </p>
+
+        <p class="long-text" data-delay="300">
+          Experience the finest dishes made from fresh ingredients, providing an unforgettable dining experience for every guest who walks through our doors.
+        </p>
+
+        <!-- Experience & Master Chefs Row -->
+        <div class="stats-row" data-delay="400">
+          <div class="stat">
+            <div class="vertical-line"></div>
+            <div class="stat-text">
+              <span class="counter" data-target="11">0</span>
+              <span class="label">Years of <br> <span id="experience">EXPERIENCE</span></span>
+            </div>
+          </div>
+          <div class="stat">
+            <div class="vertical-line"></div>
+            <div class="stat-text">
+              <span class="counter" data-target="35">0</span>
+              <span class="label">Popular <br> <span id="master">MASTER CHEFS</span></span>
+            </div>
+          </div>
+        </div>
+
+        <button class="btn-read-more" data-delay="500">READ MORE</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- =========================
+    TEAM SECTION
+========================= -->
+<section id="team" class="team-section">
+  <div class="container">
+    
+    <!-- Heading -->
+    <div class="team-header">
+      <div class="menu-title">
+      <span class="line"></span>
+      <h4>Team Members</h4>
+      <span class="line"></span>
+      </div>
+      <h2 class="team-main-title">Our Master Chefs</h2>
+    </div>
+
+    <!-- Team Row -->
+    <div class="team-row">
+
+      <!-- Member -->
+      <div class="team-card scroll-anim">
+        <div class="team-img">
+          <img src="images/chef1.jpeg" alt="Chef">
+          <div class="team-overlay">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <h3 class="team-name">David Williams</h3>
+        <p class="team-position">Master Chef</p>
+      </div>
+
+      <!-- Member -->
+      <div class="team-card scroll-anim">
+        <div class="team-img">
+          <img src="images/chef2.jpeg" alt="Chef">
+          <div class="team-overlay">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <h3 class="team-name">Sophia Smith</h3>
+        <p class="team-position">Senior Chef</p>
+      </div>
+
+      <!-- Member -->
+      <div class="team-card scroll-anim">
+        <div class="team-img">
+          <img src="images/chef3.jpeg" alt="Chef">
+          <div class="team-overlay">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <h3 class="team-name">Michael Brown</h3>
+        <p class="team-position">Chef Assistant</p>
+      </div>
+
+      <!-- Member -->
+      <div class="team-card scroll-anim">
+        <div class="team-img">
+          <img src="images/chef4.jpeg" alt="Chef">
+          <div class="team-overlay">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <h3 class="team-name">Emily Johnson</h3>
+        <p class="team-position">Pastry Chef</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- =========================
+    TESTIMONIALS SECTION
+========================= -->
+<section id="testimonials" class="testimonials-section">
+  <div class="container">
+
+    <!-- Section Titles -->
+    <div class="testimonial-header scroll-anim">
+      <div class="title-wrap">
+        <span class="line"></span>
+        <h4 class="small-title">Testimonials</h4>
+        <span class="line"></span>
+      </div>
+      <h2>What Our Client Says!!</h2>
+    </div>
+
+    <!-- Swiper -->
+    <div class="swiper testimonial-swiper scroll-anim">
+      <div class="swiper-wrapper">
+
+        <!-- Slide 1 -->
+        <div class="swiper-slide testimonial-card">
+          <div class="quote-icons">
+            <i class="fa-solid fa-quote-left"></i>
+          </div>
+          <p class="testimonial-text">
+            The food was absolutely wonderful, from preparation to presentation, very pleasing.
+          </p>
+          <div class="testimonial-footer">
+            <img src="images/p1.jpeg" alt="Client">
+            <div class="client-info">
+              <h4>John Carter</h4>
+              <p>Businessman</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide testimonial-card">
+          <div class="quote-icons">
+            <i class="fa-solid fa-quote-left"></i>
+          </div>
+          <p class="testimonial-text">
+            Great ambiance, excellent service, and the dishes were top-notch. Highly recommend!
+          </p>
+          <div class="testimonial-footer">
+            <img src="images/p2.jpeg" alt="Client">
+            <div class="client-info">
+              <h4>Sarah Johnson</h4>
+              <p>Designer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide testimonial-card">
+          <div class="quote-icons">
+            <i class="fa-solid fa-quote-left"></i>
+          </div>
+          <p class="testimonial-text">
+            Great ambiance, excellent service, and the dishes were top-notch. Highly recommend!
+          </p>
+          <div class="testimonial-footer">
+            <img src="images/p3.jpeg" alt="Client">
+            <div class="client-info">
+              <h4>Sarah Johnson</h4>
+              <p>Designer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="swiper-slide testimonial-card">
+          <div class="quote-icons">
+            <i class="fa-solid fa-quote-left"></i>
+          </div>
+          <p class="testimonial-text">
+            Great ambiance, excellent service, and the dishes were top-notch. Highly recommend!
+          </p>
+          <div class="testimonial-footer">
+            <img src="images/p4.jpeg" alt="Client">
+            <div class="client-info">
+              <h4>Sarah Johnson</h4>
+              <p>Designer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="swiper-slide testimonial-card">
+          <div class="quote-icons">
+            <i class="fa-solid fa-quote-left"></i>
+          </div>
+          <p class="testimonial-text">
+            Great ambiance, excellent service, and the dishes were top-notch. Highly recommend!
+          </p>
+          <div class="testimonial-footer">
+            <img src="images/p5.jpeg" alt="Client">
+            <div class="client-info">
+              <h4>Sarah Johnson</h4>
+              <p>Designer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 6 -->
+        <div class="swiper-slide testimonial-card">
+          <div class="quote-icons">
+            <i class="fa-solid fa-quote-left"></i>
+          </div>
+          <p class="testimonial-text">
+            Great ambiance, excellent service, and the dishes were top-notch. Highly recommend!
+          </p>
+          <div class="testimonial-footer">
+            <img src="images/p6.jpeg" alt="Client">
+            <div class="client-info">
+              <h4>Sarah Johnson</h4>
+              <p>Designer</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- =========================
+    FOOTER SECTION
+========================= -->
+<footer class="footer-section scroll-anim">
+  <div class="container footer-container">
+    <div class="footer-row">
+      
+      <!-- Column 1: Company -->
+      <div class="footer-col">
+        <div class="footer-title-wrap">
+          <div class="footer-line"></div>
+          <h4 class="footer-title">Company</h4>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Reservation</a></li>
+          <li><a href="#">Privacy & Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2: Contact -->
+      <div class="footer-col">
+        <div class="footer-title-wrap">
+          <div class="footer-line"></div>
+          <h4 class="footer-title">Contact</h4>
+        </div>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> 123 Main Street, Kabul, Afghanistan</li>
+          <li><i class="fa-solid fa-phone"></i> +93 700 000 000</li>
+          <li><i class="fa-solid fa-envelope"></i> info@restaurant.com</li>
+        </ul>
+        <div class="footer-socials">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 3: Opening -->
+      <div class="footer-col">
+        <div class="footer-title-wrap">
+          <div class="footer-line"></div>
+          <h4 class="footer-title">Opening</h4>
+        </div>
+        <ul class="footer-opening">
+          <li>Saturday - Thursday</li>
+          <li>07:00 AM - 12:00 PM</li>
+          <li>Friday</li>
+          <li>10:00 AM - 08:00 PM</li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Newsletter -->
+      <div class="footer-col">
+        <div class="footer-title-wrap">
+          <div class="footer-line"></div>
+          <h4 class="footer-title">Newsletter</h4>
+        </div>
+        <p class="newsletter-text">Subscribe to get updates on our latest offers and delicious recipes!</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit">Sign Up</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 <span>Restaurant</span>. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+
+
+<!-- SWIPER JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- main js link -->
+ <script src="main.js"></script>
+</body>
+</html>

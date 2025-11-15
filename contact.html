@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Restaurant — Home</title>
+  <!-- Swiper CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <!-- font awasome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR SECTION -->
+  <div class="navbar-wrap">
+    <header class="navbar" id="navbar">
+      <!-- Logo (left) -->
+      <a href="#" class="logo" id="logo" style="text-decoration: none; margin-top: 10px;">
+        <!-- <div class="mark">R</div> -->
+        <div class="text">
+          <img src="images/logo2.png" width="50" style="border-radius: 50%;" alt="">
+        </div>
+      </a>
+
+      <!-- Desktop nav (right) -->
+      <nav class="desktop-menu" id="desktopMenu" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+
+        <a href="book.html" class="cta-btn" id="bookBtnTop">BOOK A TABLE</a>
+      </nav>
+
+      <!-- hamburger shown on small screens -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span class="bars"></span>
+    <i class="fa-solid fa-xmark close-icon"></i>
+      </button>
+    </header>
+
+    <!-- mobile menu (top-to-bottom slide) -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="about.html" class="mobile-link">About</a>
+      <a href="services.html" class="mobile-link">Services</a>
+      <a href="menu.html" class="mobile-link">Menu</a>
+      <a href="contact.html" class="mobile-link active">Contact</a>
+      <div class="cta">
+      <a href="#" class="cta-btn" style="width: 100%;" id="bookBtnTop">BOOK A TABLE</a>
+      </div>
+    </div>
+  </div>
+
+
+<!-- GO TO TOP BUTTON -->
+<button id="goTopBtn" title="Go to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+ <!-- ===========================
+     PAGE HEADER SECTION
+=========================== -->
+<section class="page-header">
+  <div class="header-content">
+    <h2>Contact Us</h2>
+    <p>
+      <a href="index.html">Home</a> 
+      <span>></span> 
+      <a href="contact.html">Contact</a>
+    </p>
+  </div>
+</section>
+
+
+ <!-- ===========================
+     CONTACT SECTION
+=========================== -->
+    <section id="contact" class="contact-section">
+         <!-- Heading -->
+    <div class="team-header">
+      <div class="menu-title">
+      <span class="line"></span>
+      <h4 style="color: #fea222;">Our Services</h4>
+      <span class="line"></span>
+      </div>
+      <h2 style="color: #333;" class="team-main-title">Explore Our Services</h2>
+    </div>
+  <div class="container">
+    <div class="contact-row">
+      
+      <!-- Left Column (Map) -->
+
+     
+      <div class="contact-map" data-animate="fade-right">
+         <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13147.398405897386!2d69.15756430646422!3d34.53203821767727!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d16ec60902da77%3A0xd7fa01592207a38!2sShahar-e-Naw%2C%20Kabul%2C%20Afghanistan!5e0!3m2!1sen!2s!4v1763036270556!5m2!1sen!2s"
+       width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+      </div>
+
+      <!-- Right Column (Form) -->
+      <div class="contact-form" data-animate="fade-left">
+        <!-- <h2>Contact Us</h2> -->
+        <form>
+          <div class="form-row">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+          </div>
+          <input type="text" placeholder="Subject" required>
+          <textarea placeholder="Your Message" rows="6" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- =========================
+    FOOTER SECTION
+========================= -->
+<footer class="footer-section scroll-anim">
+  <div class="container footer-container">
+    <div class="footer-row">
+      
+      <!-- Column 1: Company -->
+      <div class="footer-col">
+        <div class="footer-title-wrap">
+          <div class="footer-line"></div>
+          <h4 class="footer-title">Company</h4>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Reservation</a></li>
+          <li><a href="#">Privacy & Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2: Contact -->
+      <div class="footer-col">
+        <div class="footer-title-wrap">
+          <div class="footer-line"></div>
+          <h4 class="footer-title">Contact</h4>
+        </div>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> 123 Main Street, Kabul, Afghanistan</li>
+          <li><i class="fa-solid fa-phone"></i> +93 700 000 000</li>
+          <li><i class="fa-solid fa-envelope"></i> info@restaurant.com</li>
+        </ul>
+        <div class="footer-socials">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 3: Opening -->
+      <div class="footer-col">
+        <div class="footer-title-wrap">
+          <div class="footer-line"></div>
+          <h4 class="footer-title">Opening</h4>
+        </div>
+        <ul class="footer-opening">
+          <li>Saturday - Thursday</li>
+          <li>07:00 AM - 12:00 PM</li>
+          <li>Friday</li>
+          <li>10:00 AM - 08:00 PM</li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Newsletter -->
+      <div class="footer-col">
+        <div class="footer-title-wrap">
+          <div class="footer-line"></div>
+          <h4 class="footer-title">Newsletter</h4>
+        </div>
+        <p class="newsletter-text">Subscribe to get updates on our latest offers and delicious recipes!</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit">Sign Up</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 <span>Restaurant</span>. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+
+
+<!-- SWIPER JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- main js link -->
+ <script src="main.js"></script>
+</body>
+</html>

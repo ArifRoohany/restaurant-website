@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Restaurant — Home</title>
+  <!-- Swiper CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <!-- font awasome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR SECTION -->
+  <div class="navbar-wrap">
+    <header class="navbar" id="navbar">
+      <!-- Logo (left) -->
+      <a href="#" class="logo" id="logo" style="text-decoration: none; margin-top: 10px;">
+        <!-- <div class="mark">R</div> -->
+        <div class="text">
+          <img src="images/logo2.png" width="50" style="border-radius: 50%;" alt="">
+        </div>
+      </a>
+
+      <!-- Desktop nav (right) -->
+      <nav class="desktop-menu" id="desktopMenu" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+
+        <a href="book.html" class="cta-btn" id="bookBtnTop">BOOK A TABLE</a>
+      </nav>
+
+      <!-- hamburger shown on small screens -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span class="bars"></span>
+    <i class="fa-solid fa-xmark close-icon"></i>
+      </button>
+    </header>
+
+    <!-- mobile menu (top-to-bottom slide) -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="about.html" class="mobile-link">About</a>
+      <a href="services.html" class="mobile-link active">Services</a>
+      <a href="menu.html" class="mobile-link">Menu</a>
+      <a href="contact.html" class="mobile-link">Contact</a>
+      <div class="cta">
+      <a href="book.html" style="width: 100%;" class="cta-btn" id="bookBtnTop">BOOK A TABLE</a>
+      </div>
+    </div>
+  </div>
+
+
+<!-- GO TO TOP BUTTON -->
+<button id="goTopBtn" title="Go to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- PAGE HEADER SECTION -->
+<section class="page-header">
+  <div class="header-content">
+    <h2>Our Services</h2>
+    <p>
+      <a href="index.html">Home</a> 
+      <span>></span> 
+      <a href="services.html">Services</a>
+    </p>
+  </div>
+</section>
+
+
+  
+<!-- FEATURE SECTION -->
+<section class="features">
+   <!-- Heading -->
+    <div class="team-header">
+      <div class="menu-title">
+      <span class="line"></span>
+      <h4 style="color: #fea222;">Our Services</h4>
+      <span class="line"></span>
+      </div>
+      <h2 style="color: #333;" class="team-main-title">Explore Our Services</h2>
+    </div>
+  <div class="container">
+    <div class="feature-card reveal" data-delay="0">
+      <i class="fa-solid fa-kitchen-set icon"></i>
+      <h3>Master Chefs</h3>
+      <p>Our skilled chefs prepare delicious dishes with passion and creativity.</p>
+    </div>
+
+    <div class="feature-card reveal" data-delay="100">
+      <i class="fa-solid fa-utensils icon"></i>
+      <h3>Quality Food</h3>
+      <p>We serve only the top quality food, prepared with fresh ingredients.</p>
+    </div>
+
+    <div class="feature-card reveal" data-delay="200">
+      <i class="fa fa-cart-plus icon"></i>
+      <h3>Online Order</h3>
+      <p>Easy and fast online ordering makes your experience faster.</p>
+    </div>
+
+    <div class="feature-card reveal" data-delay="300">
+      <i class="fa-solid fa-headset icon"></i>
+      <h3>24/7 Service</h3>
+      <p>Our customer support is available 24/7 for your convenience.</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+ <!-- RESERVATION SECTION -->
+<section id="reservation" class="reservation-section">
+  <div class="container">
+
+    <div class="reservation-row">
+
+      <!-- LEFT: image with centered video play -->
+      <div class="reservation-left animate" data-delay="0">
+        <div class="media-wrap">
+          <img src="images/customer.jpg" alt="Reservation image" class="res-image">
+        <button class="play-btn" data-video="https://www.youtube.com/embed/kRCH8kD1GD0" aria-label="Play video">
+  <i class="fa-solid fa-play"></i>
+</button>
+
+        </div>
+      </div>
+
+      <!-- RIGHT: title + form -->
+      <div class="reservation-right animate" data-delay="150">
+        <div class="section-head">
+          <span class="head-line"></span>
+          <h4 class="small-title">Reservation</h4>
+        </div>
+
+        <h2 class="main-res-title">Book A Table Online</h2>
+
+        <form id="reservation-form" class="res-form" novalidate>
+          <div class="row">
+            <div class="field">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder=" " required>
+            </div>
+            <div class="field">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder=" " required>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="datetime">Date &amp; Time</label>
+              <input type="datetime-local" id="datetime" name="datetime" placeholder=" " required>
+            </div>
+            <div class="field">
+              <label for="people">Num Of People</label>
+              <input type="number" id="people" name="people" min="1" max="50" placeholder=" " required>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field full">
+              <label for="request">Special Request</label>
+              <textarea id="request" name="request" rows="4" placeholder=" "></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-book">BOOK NOW</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Video Modal (hidden by default) -->
+<div id="video-modal" class="video-modal" aria-hidden="true">
+  <div class="video-backdrop"></div>
+  <div class="video-content" role="dialog" aria-modal="true">
+    <button class="close-video" aria-label="Close video">&times;</button>
+    <div class="video-inner">
+      <iframe src="" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+</div>
+
+
+<!-- =========================
+    FOOTER SECTION
+========================= -->
+<footer class="footer-section scroll-anim">
+  <div class="container footer-container">
+    <div class="footer-row">
+      
+      <!-- Column 1: Company -->
+      <div class="footer-col">
+        <div class="footer-title-wrap">
+          <div class="footer-line"></div>
+          <h4 class="footer-title">Company</h4>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Reservation</a></li>
+          <li><a href="#">Privacy & Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2: Contact -->
+      <div class="footer-col">
+        <div class="footer-title-wrap">
+          <div class="footer-line"></div>
+          <h4 class="footer-title">Contact</h4>
+        </div>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> 123 Main Street, Kabul, Afghanistan</li>
+          <li><i class="fa-solid fa-phone"></i> +93 700 000 000</li>
+          <li><i class="fa-solid fa-envelope"></i> info@restaurant.com</li>
+        </ul>
+        <div class="footer-socials">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 3: Opening -->
+      <div class="footer-col">
+        <div class="footer-title-wrap">
+          <div class="footer-line"></div>
+          <h4 class="footer-title">Opening</h4>
+        </div>
+        <ul class="footer-opening">
+          <li>Saturday - Thursday</li>
+          <li>07:00 AM - 12:00 PM</li>
+          <li>Friday</li>
+          <li>10:00 AM - 08:00 PM</li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Newsletter -->
+      <div class="footer-col">
+        <div class="footer-title-wrap">
+          <div class="footer-line"></div>
+          <h4 class="footer-title">Newsletter</h4>
+        </div>
+        <p class="newsletter-text">Subscribe to get updates on our latest offers and delicious recipes!</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit">Sign Up</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 <span>Restaurant</span>. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+<!-- SWIPER JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- main js link -->
+ <script src="main.js"></script>
+</body>
+</html>
