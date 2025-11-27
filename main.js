@@ -39,7 +39,9 @@
       }
     })();
 
-    //  go to top ===================================
+    /* ----------------------
+      go to top
+       ---------------------- */
       const goTopBtn = document.getElementById("goTopBtn");
 
       goTopBtn.addEventListener("click", () => {
@@ -268,9 +270,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 
-// SCROLL ANIMATION TEAM MEMBERS ==========================
-// ========================================================
-// TEAM SECTION ANIMATION ==========================
+
 // TEAM SECTION ANIMATION ==========================
 const scrollElems = document.querySelectorAll(".scroll-anim");
 
@@ -301,42 +301,30 @@ window.addEventListener("load", () => {
 // TESTIMONIALS SECTION JS
 // =========================
 
-// 1. Swiper setup
-const testimonialSwiper = new Swiper('.testimonial-swiper', {
-  slidesPerView: 3,
+const testimonialSwiper = new Swiper('.js-testimonials-slider', {
+  grabCursor: true,
   spaceBetween: 30,
   loop: true,
-  autoplay: {
-    delay: 3500,
-    disableOnInteraction: false,
-  },
   pagination: {
-    el: '.swiper-pagination',
+    el: '.js-testimonials-pagination',
     clickable: true,
   },
+    autoplay: {
+    delay: 2500,      
+    disableOnInteraction: false,
+  },
   breakpoints: {
-    0: { slidesPerView: 1 },
-    768: { slidesPerView: 2 },
-    1024: { slidesPerView: 3 }
+    320: {
+      slidesPerView: 1
+    },
+    768: {
+      slidesPerView: 2
+    },
+    1024: {
+      slidesPerView: 3
+    }
   }
 });
-
-// 2. Scroll animation for entire section (including title)
-const testimonialScrollElems = document.querySelectorAll(".scroll-anim, .main-title");
-
-const testimonialObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("show");
-      testimonialObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.2 });
-
-testimonialScrollElems.forEach(el => testimonialObserver.observe(el));
-
-
-
 
 
 // =========================

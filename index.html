@@ -14,7 +14,9 @@
 </head>
 <body>
 
-  <!-- NAVIGATION BAR SECTION -->
+  <!-- =========================
+   NAVIGATION BAR SECTION
+========================= -->
   <div class="navbar-wrap">
     <header class="navbar" id="navbar">
       <!-- Logo (left) -->
@@ -50,20 +52,22 @@
       <a href="services.html" class="mobile-link">Services</a>
       <a href="menu.html" class="mobile-link">Menu</a>
       <a href="contact.html" class="mobile-link">Contact</a>
-      <div class="cta">
-      <a href="#" class="cta-btn" style="width: 100%;" id="bookBtnTop">BOOK A TABLE</a>
-      </div>
+     <div class="cta">
+        <a href="book.html" class="cta-btn" style="width: 100%;">BOOK A TABLE</a>
+     </div>
     </div>
   </div>
 
-
-<!-- GO TO TOP BUTTON -->
+<!-- =========================
+   GO TO TOP BUTTON
+========================= -->
 <button id="goTopBtn" title="Go to top">
   <i class="fa-solid fa-arrow-up"></i>
 </button>
 
-
-  <!-- HERO SECTION -->
+<!-- =========================
+   HERO SECTION
+========================= -->
   <main class="hero" id="home">
     <div class="hero-inner">
       <div class="hero-left">
@@ -90,8 +94,9 @@
     </div>
   </main>
 
-
-<!-- FEATURE SECTION -->
+<!-- =========================
+   FEATURE SECTION
+========================= -->
 <section class="features">
   <div class="container">
 
@@ -122,8 +127,9 @@
   </div>
 </section>
 
-
-<!-- ABOUT SECTION -->
+<!-- =========================
+   ABOUT SECTION 
+========================= -->
 <section id="about" class="about-section">
   <div class="container">
     <div class="about-content">
@@ -179,7 +185,9 @@
 </section>
 
 
-<!-- TOGLE MENU SECTION -->
+<!-- =========================
+   TOGLE MENU SECTION 
+========================= -->
 <section id="toggle-menu" class="toggle-menu-section">
   <div class="container">
 
@@ -439,7 +447,10 @@
 </section>
 
 
- <!-- RESERVATION SECTION -->
+
+<!-- =========================
+    RESERVATION SECTION
+========================= -->
 <section id="reservation" class="reservation-section">
   <div class="container">
 
@@ -503,7 +514,10 @@
   </div>
 </section>
 
-<!-- Video Modal (hidden by default) -->
+
+<!-- =========================
+    Video Modal (hidden by default)
+========================= -->
 <div id="video-modal" class="video-modal" aria-hidden="true">
   <div class="video-backdrop"></div>
   <div class="video-content" role="dialog" aria-modal="true">
@@ -601,135 +615,138 @@
 
 
 
-
 <!-- =========================
     TESTIMONIALS SECTION
 ========================= -->
-<section id="testimonials" class="testimonials-section">
+<section class="testimonials">
   <div class="container">
 
-    <!-- Section Titles -->
-    <div class="testimonial-header scroll-anim">
-      <div class="title-wrap">
-        <span class="line"></span>
-        <h4 class="small-title">Testimonials</h4>
-        <span class="line"></span>
-      </div>
-      <h2>What Our Client Says!!</h2>
+    <!-- Section Header -->
+    <div class="section-header">
+      <h2 class="title">What Our Clients Say</h2>
     </div>
 
-    <!-- Swiper -->
-    <div class="swiper testimonial-swiper scroll-anim">
-      <div class="swiper-wrapper">
+    <div class="testimonials-content">
+      <div class="swiper js-testimonials-slider">
+        <div class="swiper-wrapper">
 
-        <!-- Slide 1 -->
-        <div class="swiper-slide testimonial-card">
-          <div class="quote-icons">
-            <i class="fa-solid fa-quote-left"></i>
-          </div>
-          <p class="testimonial-text">
-            The food was absolutely wonderful, from preparation to presentation, very pleasing.
-          </p>
-          <div class="testimonial-footer">
-            <img src="images/p1.jpeg" alt="Client">
-            <div class="client-info">
-              <h4>John Carter</h4>
-              <p>Businessman</p>
+          <!-- card-1 -->
+          <div class="swiper-slide testimonials-item">
+            <div class="info">
+              <img src="images/p1.jpeg" alt="">
+              <div class="text-box">
+                <h3 class="name">Michael Carter</h3>
+                <span class="job">Construction Project Manager</span>
+              </div>
+            </div>
+            <p>
+              Our company appreciated their professionalism, fast delivery, and strong attention to detail. The new website transformed how our business appears online.
+            </p>
+            <div class="rating">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="fa fa-star"></i>
             </div>
           </div>
-        </div>
 
-        <!-- Slide 2 -->
-        <div class="swiper-slide testimonial-card">
-          <div class="quote-icons">
-            <i class="fa-solid fa-quote-left"></i>
-          </div>
-          <p class="testimonial-text">
-            Great ambiance, excellent service, and the dishes were top-notch. Highly recommend!
-          </p>
-          <div class="testimonial-footer">
-            <img src="images/p2.jpeg" alt="Client">
-            <div class="client-info">
-              <h4>Sarah Johnson</h4>
-              <p>Designer</p>
+          <!-- card-2 -->
+          <div class="swiper-slide testimonials-item">
+            <div class="info">
+              <img src="images/p2.jpeg" alt="">
+              <div class="text-box">
+                <h3 class="name">Sarah Thompson</h3>
+                <span class="job">Interior Designer</span>
+              </div>
+            </div>
+            <p>
+              Working with them was incredible. They created a clean, modern website that represents my design style perfectly and attracts new clients consistently.
+            </p>
+            <div class="rating">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="fa fa-star"></i>
             </div>
           </div>
-        </div>
 
-        <!-- Slide 3 -->
-        <div class="swiper-slide testimonial-card">
-          <div class="quote-icons">
-            <i class="fa-solid fa-quote-left"></i>
-          </div>
-          <p class="testimonial-text">
-            Great ambiance, excellent service, and the dishes were top-notch. Highly recommend!
-          </p>
-          <div class="testimonial-footer">
-            <img src="images/p3.jpeg" alt="Client">
-            <div class="client-info">
-              <h4>Sarah Johnson</h4>
-              <p>Designer</p>
+          <!-- card-3 -->
+          <div class="swiper-slide testimonials-item">
+            <div class="info">
+              <img src="images/p3.jpeg" alt="">
+              <div class="text-box">
+                <h3 class="name">David Nguyen</h3>
+                <span class="job">Real Estate Consultant</span>
+              </div>
+            </div>
+            <p>
+              The website greatly increased customer inquiries. The design is clean, fast, and very easy for my clients to navigate every single day.
+            </p>
+            <div class="rating">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="fa fa-star"></i>
             </div>
           </div>
-        </div>
 
-        <!-- Slide 4 -->
-        <div class="swiper-slide testimonial-card">
-          <div class="quote-icons">
-            <i class="fa-solid fa-quote-left"></i>
-          </div>
-          <p class="testimonial-text">
-            Great ambiance, excellent service, and the dishes were top-notch. Highly recommend!
-          </p>
-          <div class="testimonial-footer">
-            <img src="images/p4.jpeg" alt="Client">
-            <div class="client-info">
-              <h4>Sarah Johnson</h4>
-              <p>Designer</p>
+          <!-- card-4 -->
+          <div class="swiper-slide testimonials-item">
+            <div class="info">
+              <img src="images/p4.jpeg" alt="">
+              <div class="text-box">
+                <h3 class="name">Emily Rodriguez</h3>
+                <span class="job">Architect</span>
+              </div>
+            </div>
+            <p>
+              They delivered more than expected. The layout is beautiful, responsive, and professional. My architectural portfolio finally looks modern and impressive online.
+            </p>
+            <div class="rating">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="fa fa-star"></i>
             </div>
           </div>
-        </div>
 
-        <!-- Slide 5 -->
-        <div class="swiper-slide testimonial-card">
-          <div class="quote-icons">
-            <i class="fa-solid fa-quote-left"></i>
-          </div>
-          <p class="testimonial-text">
-            Great ambiance, excellent service, and the dishes were top-notch. Highly recommend!
-          </p>
-          <div class="testimonial-footer">
-            <img src="images/p5.jpeg" alt="Client">
-            <div class="client-info">
-              <h4>Sarah Johnson</h4>
-              <p>Designer</p>
+          <!-- card-5 -->
+          <div class="swiper-slide testimonials-item">
+            <div class="info">
+              <img src="images/p5.jpeg" alt="">
+              <div class="text-box">
+                <h3 class="name">Mark Harrison</h3>
+                <span class="job">Business Owner</span>
+              </div>
+            </div>
+            <p>
+              Their communication and creativity were excellent. The new website looks amazing, loads quickly, and works smoothly across all devices without any issues.
+            </p>
+            <div class="rating">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="fa fa-star"></i>
             </div>
           </div>
-        </div>
 
-        <!-- Slide 6 -->
-        <div class="swiper-slide testimonial-card">
-          <div class="quote-icons">
-            <i class="fa-solid fa-quote-left"></i>
-          </div>
-          <p class="testimonial-text">
-            Great ambiance, excellent service, and the dishes were top-notch. Highly recommend!
-          </p>
-          <div class="testimonial-footer">
-            <img src="images/p6.jpeg" alt="Client">
-            <div class="client-info">
-              <h4>Sarah Johnson</h4>
-              <p>Designer</p>
+          <!-- card-6 -->
+          <div class="swiper-slide testimonials-item">
+            <div class="info">
+              <img src="images/p6.jpeg" alt="">
+              <div class="text-box">
+                <h3 class="name">Olivia Martinez</h3>
+                <span class="job">Marketing Specialist</span>
+              </div>
+            </div>
+            <p>
+              They built a powerful and engaging website that increased our conversions. I love the smooth animations, layout, and professional color selection they used.
+            </p>
+            <div class="rating">
+              <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+              <i class="fa fa-star"></i><i class="fa fa-star"></i>
             </div>
           </div>
+
         </div>
+
+        <div class="swiper-pagination js-testimonials-pagination"></div>
       </div>
-
-      <!-- Pagination -->
-      <div class="swiper-pagination"></div>
     </div>
   </div>
 </section>
+
+
 
 
 
